@@ -1,0 +1,26 @@
+{
+  "url": "",
+  "contact": {
+    "company": "GinexaTech",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": ""
+  },
+  "currency": "USD",
+  "pkrRate": null,
+  "gateway": true,
+  "plans": [
+    { "id": "pc", "name": "One PC", "price": { "month": 29, "year": 290 } },
+    { "id": "server", "name": "Server + counters", "price": { "month": 39, "year": 390 } },
+    { "id": "erp", "name": "With ERPNext", "price": { "month": 20, "year": 200 }, "key": false }
+  ],
+  "refundDays": null,
+  "transfer": [],
+  "installer": {
+    "file": "GinexaPOS-Setup-2.3.1.exe",
+    "version": "2.3.1",
+    "sizeMb": 71,
+    "sha256": "5D5FD5400126CF39B20A3F9AF06F1D5EB83565A6AAF4995F93FEE39D06156DBF"
+  }
+}

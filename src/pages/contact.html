@@ -1,0 +1,15 @@
+---
+title: Contact
+description: Ask us about plans, a trial for your shop, ERPNext or a problem.
+---
+<div class="wrap page"><h1>Write to us</h1><p class="lead">Tell us what you sell and how many counters you have. That is enough to start.</p><div class="two"><div>
+<form id="contact">
+<label><span>Your name</span><input name="name" autocomplete="name" maxlength="80" required></label>
+<label><span>Phone or email</span><input name="contact" maxlength="120" required><span class="hint">We answer here.</span></label>
+<label><span>Topic (optional)</span><input name="topic" maxlength="60"></label>
+<label><span>Message</span><textarea name="text" maxlength="3000" required></textarea></label>
+<label class="trap" aria-hidden="true"><span>Leave this empty</span><input name="website" tabindex="-1" autocomplete="off"></label>
+<p class="msg" hidden></p>
+<button type="submit">Send the message</button>
+</form>
+</div><div class="panel"><h2>{{company}}</h2><ul class="contacts">{{contactlist}}</ul><p>Useful to know when you write:</p><ul class="ticks"><li>Restaurant, retail or tickets?</li><li>How many counters?</li><li>Do you use ERPNext?</li><li>Which printers do you have?</li></ul><p class="quiet">Something does not work? <a href="/docs/problems/">The most common problems</a> are in the help.</p></div></div></div>

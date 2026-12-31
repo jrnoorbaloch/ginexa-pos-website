@@ -1,0 +1,35 @@
+---
+title: With ERPNext
+description: Use Ginexa POS as the counter of ERPNext v15. It sells offline and sends invoices, refunds and closings by itself.
+---
+<section class="room head"><div class="wrap"><div>
+<p class="badge" data-in>{{i.cloud}}For ERPNext v15</p>
+<h1 data-in>A fast counter for ERPNext</h1>
+<p class="lead" data-in>ERPNext keeps the books. Ginexa POS sells, also while the connection is down, and sends everything later.</p>
+<div class="acts" data-in><a class="btn" href="/docs/connect-erpnext/">Connect it {{i.go}}</a><a class="btn plain" href="/pricing/">See the price</a></div>
+</div><img class="float" data-in src="/img/3d/erp.webp" alt="A till connected to a cloud" width="900" height="660"></div></section>
+<section class="band"><div class="wrap">
+<div class="top2"><p class="tag">HOW IT WORKS</p><h2>The counter never waits for the server</h2></div>
+<ol class="how"><li><div class="pic">{{i.download}}<b>1</b></div><h3>It loads your data</h3><p>Products, groups, prices, barcodes, customers, taxes and stock come from ERPNext to every counter.</p></li><li><div class="pic">{{i.cart}}<b>2</b></div><h3>It sells on the PC</h3><p>Each bill is written to the disk of the counter first. The line may be slow or gone.</p></li><li><div class="pic">{{i.cloud}}<b>3</b></div><h3>It sends by itself</h3><p>Bills go to ERPNext in the background. One that is sent twice is booked once.</p></li></ol>
+</div></section>
+<section class="band grey"><div class="wrap two"><div>
+<p class="tag">WHAT GOES WHERE</p><h2>Real documents, not a daily total</h2>
+<div class="scroll" tabindex="0"><table><thead><tr><th>In Ginexa POS</th><th>In ERPNext</th></tr></thead><tbody>
+<tr><td>Counter Open</td><td>POS Opening Entry</td></tr><tr><td>Sale</td><td>POS Invoice</td></tr><tr><td>Refund</td><td>POS Invoice (return) against the first one</td></tr><tr><td>Money for a credit sale</td><td>Payment Entry</td></tr><tr><td>Close register</td><td>POS Closing Entry</td></tr>
+</tbody></table></div>
+<p>Tables, takeaway, add-ons, kitchen tickets and the kitchen screen work on the counter and need nothing in ERPNext.</p>
+</div><div class="panel">
+<h2>You need</h2>
+<ul class="ticks"><li>ERPNext v15 with the right to install an app</li><li>A POS Profile with warehouse, price list and payment methods</li><li>A Windows 10 or 11 PC for each counter</li></ul>
+<p class="quiet">Shared hosting without your own apps will not work.</p>
+<a class="btn" href="/contact/?topic=ERPNext">Talk about your setup</a>
+</div></div></section>
+<section class="band"><div class="wrap">
+<div class="top2"><p class="tag">MADE FOR REAL SHOPS</p><h2>When something goes wrong, you see it</h2></div>
+<div class="pts"><div><h3>The state in one word</h3><p>The sale screen shows Synced, pending or Offline. One click shows the reason and the waiting sales.</p></div><div><h3>A warning in time</h3><p>A red bar appears when a sale has waited longer than ten minutes.</p></div><div><h3>Send it again</h3><p>Correct the reason in ERPNext and send the sale again from the counter.</p></div><div><h3>Batches and serial numbers</h3><p>The batch that expires first is taken. A serial number has its own line and is sold once.</p></div><div><h3>Own groups on the counter</h3><p>Arrange products the way your cashiers think, without changing ERPNext.</p></div><div><h3>Access per PC</h3><p>Each counter is a POS Device with its own access. Switch it off in ERPNext and it stops.</p></div></div>
+</div></section>
+<section class="band grey"><div class="wrap split"><div><p class="tag">SET IT UP</p><h2>Four lines on your bench</h2><p>The app for the server is open on GitHub. Make a backup of your site first. Then install Ginexa POS on the counter, choose ERPNext, and log in once.</p><p><a href="/docs/connect-erpnext/">All steps, with the settings we recommend</a></p></div>
+<pre tabindex="0"><code>cd ~/frappe-bench
+bench get-app https://github.com/jrnoorbaloch/ginexa_pos
+bench --site your.site install-app ginexa_pos
+bench --site your.site migrate</code></pre></div></section>

@@ -1,0 +1,21 @@
+---
+title: Buy
+description: Order a licence for Ginexa POS.
+script: period.js buy.js
+hidden: yes
+bar: yes
+---
+<div class="wrap page"><h1>Order your licence</h1>
+<p class="lead">You pay on the next page. Come back to it for your licence.</p>
+<form id="buy">
+<fieldset class="period" id="period"><legend>How do you want to pay?</legend><label><input type="radio" name="period" value="month"><span>Monthly</span></label><label><input type="radio" name="period" value="year" checked><span>Yearly{{yearly}}</span></label></fieldset>
+<fieldset><legend>Plan</legend>{{option.pc}}{{option.server}}{{option.erp}}</fieldset>
+<label><span>Name of the shop</span><input name="shop" maxlength="80" autocomplete="organization" required></label>
+<label><span>Your name</span><input name="name" maxlength="80" autocomplete="name" required></label>
+<label><span>Phone</span><input name="phone" type="tel" maxlength="30" autocomplete="tel" required></label>
+<label><span>Email</span><input name="email" type="email" maxlength="120" autocomplete="email" required></label>
+<label id="pcbox"><span>Code of the PC (can be added later)</span><input name="pc" maxlength="40" placeholder="3F2A-91BC-07DE-5A11" autocomplete="off"><span class="hint">In Ginexa POS: Back office › Licence &amp; backup.</span></label>
+<p class="msg" hidden></p>
+<button type="submit">Place the order</button>
+<p class="quiet">By ordering you accept the <a href="/terms/">terms</a>.</p>
+</form></div>
