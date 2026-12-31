@@ -18,10 +18,10 @@
   "refundDays": null,
   "transfer": [],
   "installer": {
-    "file": "GinexaPOS-Setup-2.3.1.exe",
-    "version": "2.3.1",
+    "file": "GinexaPOS-Setup-2.4.1.exe",
+    "version": "2.4.1",
     "sizeMb": 71,
-    "url": "https://github.com/jrnoorbaloch/ginexa-pos-website/raw/downloads/GinexaPOS-Setup-2.3.1.exe",
-    "sha256": "5D5FD5400126CF39B20A3F9AF06F1D5EB83565A6AAF4995F93FEE39D06156DBF"
+    "url": "https://github.com/jrnoorbaloch/ginexa-pos-website/raw/downloads/GinexaPOS-Setup-2.4.1.exe",
+    "sha256": "616C4B0700FB7C6D7861F19956D0B41A77CADE3E937F3B5BD127759AAAD22B0B"
   }
 }
