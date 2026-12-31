@@ -218,9 +218,10 @@ test('preview: opens in a folder, and offers nothing that needs the server', () 
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'preview-'));
   build({ out, preview: '/shop', log() { } });
   const all = fs.readdirSync(out, { recursive: true }).filter(f => f.endsWith('.html')).map(f => fs.readFileSync(path.join(out, f), 'utf8')).join('');
-  assert.doesNotMatch(all, /(href|src)="\/(?!shop\/)/); assert.doesNotMatch(all, /id="contact"|\/buy\/|\.exe"/);
+  assert.doesNotMatch(all, /(href|src)="\/(?!shop\/)/); assert.doesNotMatch(all, /id="contact"|\/buy\/|href="\/shop\/download\/[^"]/);
   assert.match(fs.readFileSync(path.join(out, 'css/site.css'), 'utf8'), /url\(\/shop\/font/); assert.match(fs.readFileSync(path.join(out, 'js/docs.js'), 'utf8'), /fetch\('\/shop\/js/);
   assert.match(fs.readFileSync(path.join(out, 'index.html'), 'utf8'), /Get the demo <svg|Get the demo\s*</); assert.doesNotMatch(fs.readFileSync(path.join(out, 'index.html'), 'utf8'), /preview of the website/);
+  assert.match(fs.readFileSync(path.join(out, 'download/index.html'), 'utf8'), /href="https:\/\/[^"]+\.exe"/);
   assert.equal(fs.existsSync(path.join(out, 'admin')), false);
   fs.rmSync(out, { recursive: true });
 });

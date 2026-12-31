@@ -58,7 +58,7 @@ const TOPICS = {
 };
 
 export function build({ site = JSON.parse(fs.readFileSync(path.join(here, 'site.json'), 'utf8')), out = path.join(here, 'dist'), log = console.log, preview = '' } = {}) {
-  // a preview has only the pages, no server: no orders, no messages, no installer. `preview` is the folder it is opened in, such as /name
+  // a preview has only the pages, no server: no orders and no messages, and the installer comes from installer.url. `preview` is the folder it is opened in, such as /name
   if (preview) site = { ...site, gateway: false, transfer: [] };
   const src = path.join(here, 'src'), c = site.contact, warn = [];
   fs.rmSync(out, { recursive: true, force: true });
@@ -94,7 +94,7 @@ export function build({ site = JSON.parse(fs.readFileSync(path.join(here, 'site.
   const fill = t => t.replace(/\{\{([\w.0-9]+)\}\}/g, (_, k) => { if (!(k in parts)) throw new Error('Unknown {{' + k + '}}'); return parts[k]; });
 
   const offline = b => b.replace(/<form id="contact">[\s\S]*?<\/form>/, '<p class="msg">This is a preview of the website. Messages cannot be sent from here yet.</p>')
-    .replace(/<a class="btn" href="\/download\/\{\{file\}\}">[\s\S]*?<\/a>/, '<span class="msg">This is a preview of the website. The installer is not here yet.</span>');
+    .replace('href="/download/{{file}}"', `href="${esc(site.installer.url)}"`);
 
   const urls = [];
   function page(url, { title, description = '', body, cls = '', script = '', hidden, bar, motion = !hidden && cls !== 'docs' }) {

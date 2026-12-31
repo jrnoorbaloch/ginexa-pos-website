@@ -25,7 +25,7 @@ node server.mjs         http://127.0.0.1:8080/
 * `contact`: only what is filled in is shown.
 * `refundDays`: number of days; `null` leaves the page out. Payment companies usually ask for this page.
 * `url`: `https://…` without `/` at the end; needed for Google.
-* `installer`: name, version, size and SHA-256 of the installer. Change all four for a new version.
+* `installer`: name, version, size and SHA-256 of the installer. `url`: only for the preview. Change all for a new version.
 
 ## An order
 
@@ -47,8 +47,9 @@ and nginx or Caddy with https in front together with `TRUST_PROXY=1`.
 ## Preview on GitHub Pages
 
 `node build.mjs --preview ginexa-pos-website` makes `dist-preview/`: the pages and the help for
-https://jrnoorbaloch.github.io/ginexa-pos-website/, without orders, messages and installer, and hidden from search engines.
-It is the branch `gh-pages` of the repository; `main` holds these files.
+https://jrnoorbaloch.github.io/ginexa-pos-website/, without orders and messages, and hidden from search engines.
+It is the branch `gh-pages` of the repository; `main` holds these files. The installer for the preview
+is in the branch `downloads`; `installer.url` in site.json points to it.
 
 ## Safepay (the payment company)
 
