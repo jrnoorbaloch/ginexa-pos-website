@@ -79,7 +79,7 @@ export function build({ site = JSON.parse(fs.readFileSync(path.join(here, 'site.
           : `<p class="cost"><b class="price">${esc(money(site, p.price.month))}</b><span>/month</span></p>`) + '</div>').join('')],
       ['today.' + p.id, priced(p).map(t => `<p class="today" data-period="${t}">Today you pay ${esc(money(site, p.price[t]))} for ${t === 'year' ? '12 months' : 'one month'}. It does not renew by itself.</p>`).join('')],
       ['off.' + p.id, off(p) > 0 ? `<span class="off" data-period="year">${off(p)}% off</span>` : ''],
-      ['buy.' + p.id, ['month', 'year'].map(t => p.price[t] > 0 && canBuy ? `<a class="btn" data-period="${t}" href="/buy/?plan=${p.id}&amp;period=${t}">Choose plan</a>` : `<a class="btn" data-period="${t}" href="/contact/?topic=${encodeURIComponent(`Price: ${p.name}, ${t === 'month' ? 'monthly' : 'yearly'}`)}">Ask for the price</a>`).join('')],
+      ['buy.' + p.id, ['month', 'year'].map(t => p.price[t] > 0 && canBuy ? `<a class="btn" data-period="${t}" href="/buy/?plan=${p.id}&amp;period=${t}">Choose plan</a>` : `<a class="btn" data-period="${t}" href="/contact/?topic=${encodeURIComponent(`Price: ${p.name}, ${t === 'month' ? 'monthly' : 'yearly'}`)}">${p.price[t] > 0 ? 'Ask about this plan' : 'Ask for the price'}</a>`).join('')],
       ['option.' + p.id, priced(p).length ? `<label class="pick"><input type="radio" name="plan" value="${p.id}"${p.key === false ? ' data-nokey' : ''} required><span><b>${esc(p.name)}</b>${priced(p).map(t => ` <span data-period="${t}">${esc(money(site, p.price[t]))} for ${t === 'year' ? '12 months' : 'one month'}</span>`).join('')}</span></label>` : ''],
     ])),
     contactlist: [
@@ -94,7 +94,7 @@ export function build({ site = JSON.parse(fs.readFileSync(path.join(here, 'site.
   const fill = t => t.replace(/\{\{([\w.0-9]+)\}\}/g, (_, k) => { if (!(k in parts)) throw new Error('Unknown {{' + k + '}}'); return parts[k]; });
 
   const offline = b => b.replace(/<form id="contact">[\s\S]*?<\/form>/, '<p class="msg">This is a preview of the website. Messages cannot be sent from here yet.</p>')
-    .replace(/<a class="btn" href="\/download\/[^>]*>[\s\S]*?<\/a>/, '<span class="msg">This is a preview of the website. The installer is not here yet.</span>');
+    .replace(/<a class="btn" href="\/download\/\{\{file\}\}">[\s\S]*?<\/a>/, '<span class="msg">This is a preview of the website. The installer is not here yet.</span>');
 
   const urls = [];
   function page(url, { title, description = '', body, cls = '', script = '', hidden, bar, motion = !hidden && cls !== 'docs' }) {
