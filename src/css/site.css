@@ -150,3 +150,4 @@ footer .wrap { display: grid; grid-template-columns: 2.2fr 1fr 1fr 1fr; gap: 32p
   .helpbar { flex-direction: column-reverse; align-items: stretch; gap: 16px; } .helpbar .find { width: 100%; } .toc ul { columns: 1; } footer .wrap { grid-template-columns: 1fr 1fr; } footer .wrap > :first-child { grid-column: 1 / -1; } dl.sum { grid-template-columns: 1fr; gap: 0; } dl.sum dd { margin-bottom: 10px; } .panel { padding: 22px; } .left .cardlet { width: 52%; } .faq details { padding: 0 18px; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
+.room .msg { color: var(--ink, #0f0a2a); }
