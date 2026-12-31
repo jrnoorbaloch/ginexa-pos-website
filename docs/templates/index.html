@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Change the receipt – Ginexa POS</title>
+<meta name="description" content="Logo, header, footer, and your own template with live preview.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/ginexa-pos-website/img/favicon.ico">
+<link rel="stylesheet" href="/ginexa-pos-website/css/site.css">
+<script src="/ginexa-pos-website/js/site.js" defer></script>
+<script src="/ginexa-pos-website/js/docs.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/ginexa-pos-website/"><svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="gs" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b7bff"/><stop offset="1" stop-color="#4b2fd6"/></linearGradient></defs><rect width="34" height="34" rx="10" fill="url(#gs)"/><path d="M23.5 12.3a8 8 0 1 0 1.5 5.2h-6.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Ginexa POS</a>
+<button class="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="/ginexa-pos-website/features/">Features</a><a href="/ginexa-pos-website/pricing/">Pricing</a><a href="/ginexa-pos-website/erpnext/">ERPNext</a><a href="/ginexa-pos-website/docs/" aria-current="page">Help</a><a href="/ginexa-pos-website/faq/">Questions</a><a href="/ginexa-pos-website/contact/">Contact</a><a class="btn small" href="/ginexa-pos-website/download/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11 12 15.5 16.5 11M4.5 19.5h15"/></svg>Get the demo</a></nav>
+</div></header>
+
+<main id="main">
+<section class="room head bar"></section><div class="wrap helpbar"><p class="crumb"><a href="/ginexa-pos-website/docs/">Help Center</a> › <a href="/ginexa-pos-website/docs/topic-settings/">Settings</a> › Change the receipt</p><div class="finder"><label class="find"><span class="sr">Search the help</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input type="search" id="find" autocomplete="off" placeholder="Search the help"></label><div id="found" hidden></div></div></div>
+<div class="wrap doc"><aside><nav aria-label="Articles in this section"><h2>Articles in this section</h2><a href="/ginexa-pos-website/docs/users/">Users and roles</a><a href="/ginexa-pos-website/docs/printers/">Printers and cash drawer</a><a href="/ginexa-pos-website/docs/templates/" aria-current="page">Change the receipt</a><a href="/ginexa-pos-website/docs/appearance/">Colours and buttons</a><a href="/ginexa-pos-website/docs/backup/">Backups</a><a href="/ginexa-pos-website/docs/licence/">Licence</a><a href="/ginexa-pos-website/docs/general/">Scanner and cash notes</a><a class="all" href="/ginexa-pos-website/docs/">All topics</a></nav></aside>
+<article data-title="Change the receipt"><h1>Change the receipt</h1>
+<div class="by"><svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="gs" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b7bff"/><stop offset="1" stop-color="#4b2fd6"/></linearGradient></defs><rect width="34" height="34" rx="10" fill="url(#gs)"/><path d="M23.5 12.3a8 8 0 1 0 1.5 5.2h-6.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Ginexa Support</b>For version 2.3.1 · 1 min to read</span></div>
+<p class="lead">Logo, header, footer, and your own template with live preview.</p>
+<nav class="toc" aria-label="On this page"><b>On this page</b><ul><li><a href="#your-own-template">Your own template</a></li><li><a href="#examples">Examples</a></li><li><a href="#which-template-is-used">Which template is used</a></li></ul></nav>
+<p>Name, address and logo come from <b>My company</b>, or from ERPNext.</p>
+<h2 id="your-own-template">Your own template</h2>
+<p><b>Settings › Printers › Print-template</b> has the receipt, the kitchen ticket, the reports and the label. They are HTML with <b>Jinja</b>, as in print formats of ERPNext. The preview shows a sample sale or your last real one. <em>Variables / help</em> lists every field.</p>
+<img class="shot" src="/ginexa-pos-website/img/template.png" alt="Template editor" loading="lazy">
+<ol><li>Press <b>Duplicate</b> and change the copy. <b>Built-in design</b> brings the original back.</li><li>Change one thing, look at the preview, save.</li><li>Print one receipt.</li></ol>
+<p>Urdu, Arabic and any font of Windows can be printed. A template you never changed gets new lines by itself after an update; one you changed stays as it is.</p>
+<h2 id="examples">Examples</h2>
+<p>A line of thanks at the end:</p>
+<pre tabindex="0"><code>&lt;div class=&quot;c&quot;&gt;Thank you! See you soon.&lt;/div&gt;</code></pre>
+<p>Only for delivery orders:</p>
+<pre tabindex="0"><code>{% if doc.order_type == &quot;Delivery&quot; %}&lt;div&gt;Rider: call before you arrive&lt;/div&gt;{% endif %}</code></pre>
+<h2 id="which-template-is-used">Which template is used</h2>
+<p>One template of each kind is the default (<b>Set default</b>). A printer can also have its own, for example a kitchen ticket with bigger letters for the grill.</p>
+<div class="note"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8h.1"/></svg><span>A mistake cannot break a sale. If a template does not work, take <b>Built-in design</b>.</span></div>
+<nav class="pager" aria-label="More pages"><a href="/ginexa-pos-website/docs/printers/"><span>Previous</span>Printers and cash drawer</a><a href="/ginexa-pos-website/docs/appearance/"><span>Next</span>Colours and buttons</a></nav>
+<div class="stuck"><p><b>Still stuck?</b>Tell us what you did and what you see.</p><a class="btn" href="/ginexa-pos-website/contact/?topic=Help%3A%20Change%20the%20receipt">Ask us</a></div>
+<div class="rel"><section><h2>Related articles</h2><a href="/ginexa-pos-website/docs/company/">Shop details, payment types and taxes</a><a href="/ginexa-pos-website/docs/backup/">Backups</a><a href="/ginexa-pos-website/docs/licence/">Licence</a><a href="/ginexa-pos-website/docs/demo/">Try the demo</a><a href="/ginexa-pos-website/docs/first-shop/">Set up your own shop</a></section><section id="recent" hidden><h2>Recently viewed</h2></section></div></article></div>
+</main>
+<footer class="room"><div class="wrap">
+<div><a class="logo" href="/ginexa-pos-website/"><svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="gs" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b7bff"/><stop offset="1" stop-color="#4b2fd6"/></linearGradient></defs><rect width="34" height="34" rx="10" fill="url(#gs)"/><path d="M23.5 12.3a8 8 0 1 0 1.5 5.2h-6.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Ginexa POS</a><p>Point of sale for restaurants, shops and ticket counters on Windows. Made by GinexaTech.</p></div>
+<div><b>Product</b><a href="/ginexa-pos-website/features/">Features</a><a href="/ginexa-pos-website/pricing/">Pricing</a><a href="/ginexa-pos-website/erpnext/">With ERPNext</a><a href="/ginexa-pos-website/download/">Download</a></div>
+<div><b>Help</b><a href="/ginexa-pos-website/docs/">Documentation</a><a href="/ginexa-pos-website/faq/">Questions</a><a href="/ginexa-pos-website/contact/">Contact</a></div>
+<div><b>Legal</b><a href="/ginexa-pos-website/privacy/">Privacy</a><a href="/ginexa-pos-website/terms/">Terms</a></div>
+</div></footer>
+</body>
+</html>

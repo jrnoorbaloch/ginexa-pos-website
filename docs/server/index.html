@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One server, several counters – Ginexa POS</title>
+<meta name="description" content="Connect all counters of a shop to one PC, by cable or Wi-Fi.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/ginexa-pos-website/img/favicon.ico">
+<link rel="stylesheet" href="/ginexa-pos-website/css/site.css">
+<script src="/ginexa-pos-website/js/site.js" defer></script>
+<script src="/ginexa-pos-website/js/docs.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/ginexa-pos-website/"><svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="gs" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b7bff"/><stop offset="1" stop-color="#4b2fd6"/></linearGradient></defs><rect width="34" height="34" rx="10" fill="url(#gs)"/><path d="M23.5 12.3a8 8 0 1 0 1.5 5.2h-6.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Ginexa POS</a>
+<button class="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="/ginexa-pos-website/features/">Features</a><a href="/ginexa-pos-website/pricing/">Pricing</a><a href="/ginexa-pos-website/erpnext/">ERPNext</a><a href="/ginexa-pos-website/docs/" aria-current="page">Help</a><a href="/ginexa-pos-website/faq/">Questions</a><a href="/ginexa-pos-website/contact/">Contact</a><a class="btn small" href="/ginexa-pos-website/download/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11 12 15.5 16.5 11M4.5 19.5h15"/></svg>Get the demo</a></nav>
+</div></header>
+
+<main id="main">
+<section class="room head bar"></section><div class="wrap helpbar"><p class="crumb"><a href="/ginexa-pos-website/docs/">Help Center</a> › <a href="/ginexa-pos-website/docs/topic-several-counters/">Several counters</a> › One server, several counters</p><div class="finder"><label class="find"><span class="sr">Search the help</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input type="search" id="find" autocomplete="off" placeholder="Search the help"></label><div id="found" hidden></div></div></div>
+<div class="wrap doc"><aside><nav aria-label="Articles in this section"><h2>Articles in this section</h2><a href="/ginexa-pos-website/docs/server/" aria-current="page">One server, several counters</a><a class="all" href="/ginexa-pos-website/docs/">All topics</a></nav></aside>
+<article data-title="One server, several counters"><h1>One server, several counters</h1>
+<div class="by"><svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="gs" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b7bff"/><stop offset="1" stop-color="#4b2fd6"/></linearGradient></defs><rect width="34" height="34" rx="10" fill="url(#gs)"/><path d="M23.5 12.3a8 8 0 1 0 1.5 5.2h-6.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Ginexa Support</b>For version 2.3.1 · 2 min to read</span></div>
+<p class="lead">Connect all counters of a shop to one PC, by cable or Wi-Fi.</p>
+<nav class="toc" aria-label="On this page"><b>On this page</b><ul><li><a href="#set-up-the-server">Set up the server</a></li><li><a href="#connect-a-counter">Connect a counter</a></li><li><a href="#fixed-address">Fixed address</a></li><li><a href="#when-the-server-is-off">When the server is off</a></li><li><a href="#who-may-see-the-books">Who may see the books</a></li><li><a href="#ports">Ports</a></li><li><a href="#what-each-pc-decides-for-itself">What each PC decides for itself</a></li><li><a href="#take-a-counter-away">Take a counter away</a></li><li><a href="#good-habits">Good habits</a></li></ul></nav>
+<p>The server PC keeps the books in a PostgreSQL database, which the installer brings along. It starts with Windows; nobody has to log in. You can sell on the server PC too.</p>
+<h2 id="set-up-the-server">Set up the server</h2>
+<p>Install Ginexa POS on the main PC and choose <em>My own business</em>, then <em>server</em>. Do you already work on a single PC? Open <b>Back office › Server &amp; counters</b> and press <b>Make this PC the server</b>. All data moves along.</p>
+<img class="shot" src="/ginexa-pos-website/img/server.png" alt="Make this PC the server" loading="lazy">
+<h2 id="connect-a-counter">Connect a counter</h2>
+<ol><li>On the server: <b>Back office › Server &amp; counters › New code</b>.</li><li>On the counter: install, choose <em>counter</em>, and type the code. It works once and for 15 minutes.</li></ol>
+<p>The counter finds the server by itself, as long as both are in the same network.</p>
+<h2 id="fixed-address">Fixed address</h2>
+<p><b>Set static IP</b> gives the server PC a fixed address. <b>Automatic (router)</b> takes it back. Counters also find the server again after its address has changed.</p>
+<h2 id="when-the-server-is-off">When the server is off</h2>
+<p>Counters go on selling. The sales wait on the counter and are sent when the server is back. Spending points and the back office need the server.</p>
+<h2 id="who-may-see-the-books">Who may see the books</h2>
+<p>A counter shows the back office only if you switch it on for that counter in <b>Server &amp; counters</b>. Products, prices and taxes are changed on the server PC.</p>
+<h2 id="ports">Ports</h2>
+<p>Your firewall has to allow these in the local network only: 8790 TCP (counters) and 8791 UDP (finding the server). Do not open them to the internet.</p>
+<h2 id="what-each-pc-decides-for-itself">What each PC decides for itself</h2>
+<p>Kind of business, printers, kitchens, layout, colours, scale and kitchen screen belong to each PC. So a shop can have a restaurant counter and a retail counter at the same server.</p>
+<h2 id="take-a-counter-away">Take a counter away</h2>
+<p>In <b>Server &amp; counters</b> choose <em>Switched off</em> for it. Do that when a PC is sold or lost. First check at the counter that no sales are waiting.</p>
+<h2 id="good-habits">Good habits</h2>
+<ul><li>Choose a PC for the server that stays on while the shop is open.</li><li>Connect it by cable, not by Wi-Fi.</li><li>Update the server first, then the counters.</li><li>Switch on <a href="/ginexa-pos-website/docs/backup/">backups</a> with a second folder.</li></ul>
+<nav class="pager" aria-label="More pages"><a href="/ginexa-pos-website/docs/company/"><span>Previous</span>Shop details, payment types and taxes</a><a href="/ginexa-pos-website/docs/connect-erpnext/"><span>Next</span>Connect ERPNext</a></nav>
+<div class="stuck"><p><b>Still stuck?</b>Tell us what you did and what you see.</p><a class="btn" href="/ginexa-pos-website/contact/?topic=Help%3A%20One%20server%2C%20several%20counters">Ask us</a></div>
+<div class="rel"><section><h2>Related articles</h2><a href="/ginexa-pos-website/docs/backup/">Backups</a><a href="/ginexa-pos-website/docs/first-shop/">Set up your own shop</a><a href="/ginexa-pos-website/docs/payment/">Take a payment</a><a href="/ginexa-pos-website/docs/install/">Install Ginexa POS</a><a href="/ginexa-pos-website/docs/demo/">Try the demo</a></section><section id="recent" hidden><h2>Recently viewed</h2></section></div></article></div>
+</main>
+<footer class="room"><div class="wrap">
+<div><a class="logo" href="/ginexa-pos-website/"><svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="gs" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b7bff"/><stop offset="1" stop-color="#4b2fd6"/></linearGradient></defs><rect width="34" height="34" rx="10" fill="url(#gs)"/><path d="M23.5 12.3a8 8 0 1 0 1.5 5.2h-6.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Ginexa POS</a><p>Point of sale for restaurants, shops and ticket counters on Windows. Made by GinexaTech.</p></div>
+<div><b>Product</b><a href="/ginexa-pos-website/features/">Features</a><a href="/ginexa-pos-website/pricing/">Pricing</a><a href="/ginexa-pos-website/erpnext/">With ERPNext</a><a href="/ginexa-pos-website/download/">Download</a></div>
+<div><b>Help</b><a href="/ginexa-pos-website/docs/">Documentation</a><a href="/ginexa-pos-website/faq/">Questions</a><a href="/ginexa-pos-website/contact/">Contact</a></div>
+<div><b>Legal</b><a href="/ginexa-pos-website/privacy/">Privacy</a><a href="/ginexa-pos-website/terms/">Terms</a></div>
+</div></footer>
+</body>
+</html>

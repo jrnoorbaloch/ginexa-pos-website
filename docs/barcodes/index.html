@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barcodes, scales and labels – Ginexa POS</title>
+<meta name="description" content="Scan, weigh and print shelf labels.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/ginexa-pos-website/img/favicon.ico">
+<link rel="stylesheet" href="/ginexa-pos-website/css/site.css">
+<script src="/ginexa-pos-website/js/site.js" defer></script>
+<script src="/ginexa-pos-website/js/docs.js" defer></script>
+</head>
+<body class="docs">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/ginexa-pos-website/"><svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="gs" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b7bff"/><stop offset="1" stop-color="#4b2fd6"/></linearGradient></defs><rect width="34" height="34" rx="10" fill="url(#gs)"/><path d="M23.5 12.3a8 8 0 1 0 1.5 5.2h-6.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Ginexa POS</a>
+<button class="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="/ginexa-pos-website/features/">Features</a><a href="/ginexa-pos-website/pricing/">Pricing</a><a href="/ginexa-pos-website/erpnext/">ERPNext</a><a href="/ginexa-pos-website/docs/" aria-current="page">Help</a><a href="/ginexa-pos-website/faq/">Questions</a><a href="/ginexa-pos-website/contact/">Contact</a><a class="btn small" href="/ginexa-pos-website/download/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11 12 15.5 16.5 11M4.5 19.5h15"/></svg>Get the demo</a></nav>
+</div></header>
+
+<main id="main">
+<section class="room head bar"></section><div class="wrap helpbar"><p class="crumb"><a href="/ginexa-pos-website/docs/">Help Center</a> › <a href="/ginexa-pos-website/docs/topic-retail-and-tickets/">Retail and tickets</a> › Barcodes, scales and labels</p><div class="finder"><label class="find"><span class="sr">Search the help</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input type="search" id="find" autocomplete="off" placeholder="Search the help"></label><div id="found" hidden></div></div></div>
+<div class="wrap doc"><aside><nav aria-label="Articles in this section"><h2>Articles in this section</h2><a href="/ginexa-pos-website/docs/barcodes/" aria-current="page">Barcodes, scales and labels</a><a href="/ginexa-pos-website/docs/batches/">Batches and serial numbers</a><a href="/ginexa-pos-website/docs/tickets/">Sell printed tickets</a><a class="all" href="/ginexa-pos-website/docs/">All topics</a></nav></aside>
+<article data-title="Barcodes, scales and labels"><h1>Barcodes, scales and labels</h1>
+<div class="by"><svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="gs" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b7bff"/><stop offset="1" stop-color="#4b2fd6"/></linearGradient></defs><rect width="34" height="34" rx="10" fill="url(#gs)"/><path d="M23.5 12.3a8 8 0 1 0 1.5 5.2h-6.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Ginexa Support</b>For version 2.3.1 · 2 min to read</span></div>
+<p class="lead">Scan, weigh and print shelf labels.</p>
+<nav class="toc" aria-label="On this page"><b>On this page</b><ul><li><a href="#barcodes">Barcodes</a></li><li><a href="#barcodes-with-weight-or-price">Barcodes with weight or price</a></li><li><a href="#a-scale-on-a-cable">A scale on a cable</a></li><li><a href="#shelf-labels">Shelf labels</a></li><li><a href="#several-barcodes-for-one-product">Several barcodes for one product</a></li><li><a href="#a-scale-label-step-by-step">A scale label, step by step</a></li><li><a href="#stock-at-the-counter">Stock at the counter</a></li></ul></nav>
+<h2 id="barcodes">Barcodes</h2>
+<p>Scan a product on the sale screen to sell it. In the product table of the back office a known barcode opens the product, and an unknown one opens a new product with it.</p>
+<h2 id="barcodes-with-weight-or-price">Barcodes with weight or price</h2>
+<p>Label scales print barcodes that contain the weight or the price. Switch them on in <b>Settings › Business</b> and set the start of the code, how many digits are the product, and how many are the value.</p>
+<div class="scroll" tabindex="0"><table><thead><tr><th>21</th><th>00101</th><th>01250</th><th>7</th></tr></thead><tbody><tr><td>start</td><td>product</td><td>1.250 kg</td><td>check digit</td></tr></tbody></table></div>
+<h2 id="a-scale-on-a-cable">A scale on a cable</h2>
+<p>Choose the COM port in <b>Settings › Business</b>. Products sold by weight (unit <code>Kg</code>) then ask the scale. <b>Weigh</b> reads it again.</p>
+<h2 id="shelf-labels">Shelf labels</h2>
+<p><b>Labels</b> in the product table: choose products and copies. The label printer and the size in millimetres are in <b>Settings › Business</b>, the design is the template <em>Product Label</em>.</p>
+<h2 id="several-barcodes-for-one-product">Several barcodes for one product</h2>
+<p>Type them all into the field <em>Barcode</em>, with a comma between them. For goods without a barcode press <b>Make</b>: the program gives a new number, and you print the label yourself.</p>
+<h2 id="a-scale-label-step-by-step">A scale label, step by step</h2>
+<ol><li>Look at a label of your scale and find the 13 digits.</li><li>In <b>Settings › Business</b> switch on <em>Read scale label barcodes</em>.</li><li>Type the start of the code (prefix), for example 21, or 20-29 for all of them.</li><li>Set how many digits are the product and how many are the value, and if the value is a weight or a price.</li><li>Give the product the number from the label as its barcode.</li><li>Scan a label. The weight stands on the bill.</li></ol>
+<h2 id="stock-at-the-counter">Stock at the counter</h2>
+<p>In a retail shop the button <b>Stock</b> shows what is left. The tiles can show it too: <b>Settings › Business › Show stock on product tiles</b>.</p>
+<nav class="pager" aria-label="More pages"><a href="/ginexa-pos-website/docs/kitchen-screen/"><span>Previous</span>Kitchen screen</a><a href="/ginexa-pos-website/docs/batches/"><span>Next</span>Batches and serial numbers</a></nav>
+<div class="stuck"><p><b>Still stuck?</b>Tell us what you did and what you see.</p><a class="btn" href="/ginexa-pos-website/contact/?topic=Help%3A%20Barcodes%2C%20scales%20and%20labels">Ask us</a></div>
+<div class="rel"><section><h2>Related articles</h2><a href="/ginexa-pos-website/docs/tickets/">Sell printed tickets</a><a href="/ginexa-pos-website/docs/history/">Find an old sale</a><a href="/ginexa-pos-website/docs/kitchen-tickets/">Kitchen tickets</a><a href="/ginexa-pos-website/docs/reports/">Reports and dashboard</a><a href="/ginexa-pos-website/docs/install/">Install Ginexa POS</a></section><section id="recent" hidden><h2>Recently viewed</h2></section></div></article></div>
+</main>
+<footer class="room"><div class="wrap">
+<div><a class="logo" href="/ginexa-pos-website/"><svg viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="gs" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b7bff"/><stop offset="1" stop-color="#4b2fd6"/></linearGradient></defs><rect width="34" height="34" rx="10" fill="url(#gs)"/><path d="M23.5 12.3a8 8 0 1 0 1.5 5.2h-6.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Ginexa POS</a><p>Point of sale for restaurants, shops and ticket counters on Windows. Made by GinexaTech.</p></div>
+<div><b>Product</b><a href="/ginexa-pos-website/features/">Features</a><a href="/ginexa-pos-website/pricing/">Pricing</a><a href="/ginexa-pos-website/erpnext/">With ERPNext</a><a href="/ginexa-pos-website/download/">Download</a></div>
+<div><b>Help</b><a href="/ginexa-pos-website/docs/">Documentation</a><a href="/ginexa-pos-website/faq/">Questions</a><a href="/ginexa-pos-website/contact/">Contact</a></div>
+<div><b>Legal</b><a href="/ginexa-pos-website/privacy/">Privacy</a><a href="/ginexa-pos-website/terms/">Terms</a></div>
+</div></footer>
+</body>
+</html>
